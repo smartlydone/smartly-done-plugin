@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "smartly-done",
+  "version": "1.0.0",
+  "description": "Build and edit your Smartly Done website and forms from AI chat, with approval before anything goes live.",
+  "author": {
+    "name": "Smartly Done",
+    "url": "https://smartlydone.com"
+  },
+  "homepage": "https://account.smartlydone.com/developers",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "forms",
+    "small business",
+    "cms",
+    "form builder",
+    "smartly done"
+  ]
+}

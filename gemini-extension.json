@@ -1,0 +1,10 @@
+{
+  "name": "smartly-done",
+  "version": "1.0.0",
+  "description": "Build and edit your Smartly Done website and forms from AI chat, with approval before anything goes live.",
+  "mcpServers": {
+    "smartly-done": {
+      "httpUrl": "https://account.smartlydone.com/mcp"
+    }
+  }
+}
