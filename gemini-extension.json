@@ -4,7 +4,16 @@
   "description": "Build and edit your Smartly Done website and forms from AI chat, with approval before anything goes live.",
   "mcpServers": {
     "smartly-done": {
-      "httpUrl": "https://account.smartlydone.com/mcp"
+      "httpUrl": "https://account.smartlydone.com/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "mcp-gemini-cli",
+        "scopes": [
+          "mcp:read",
+          "mcp:write",
+          "offline_access"
+        ]
+      }
     }
   }
 }
